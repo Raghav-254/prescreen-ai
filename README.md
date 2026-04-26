@@ -11,10 +11,11 @@ AI recruiter-screen for SWE hiring. A voice agent runs structured 5–7 minute p
 
 | Resource | URL |
 |---|---|
-| **Frontend (Vercel)** | `https://<your-vercel-domain>.vercel.app` |
-| **Backend (HF Spaces)** | `https://rmittal-254-prescreen-ai-backend.hf.space` |
-| **OpenAPI docs** | `https://rmittal-254-prescreen-ai-backend.hf.space/docs` |
-| **Health check** | `https://rmittal-254-prescreen-ai-backend.hf.space/api/health` |
+| **GitHub repo** | https://github.com/Raghav-254/prescreen-ai |
+| **Frontend (Vercel)** | https://prescreen-ai-frontend-ceesdgbc8-raghav-254s-projects.vercel.app |
+| **Backend (HF Spaces)** | https://rmittal-254-prescreen-ai-backend.hf.space |
+| **OpenAPI docs** | https://rmittal-254-prescreen-ai-backend.hf.space/docs |
+| **Health check** | https://rmittal-254-prescreen-ai-backend.hf.space/api/health |
 | Design doc | [`design_doc.md`](./design_doc.md) |
 | Diagrams | [`diagrams/`](./diagrams/) (HLD + data model `.excalidraw` files) |
 
