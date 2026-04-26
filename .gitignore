@@ -1,0 +1,89 @@
+# =====================================================================
+# Secrets — NEVER commit
+# =====================================================================
+.env
+.env.local
+.env.*.local
+*.env
+!*.env.example
+
+# =====================================================================
+# Python
+# =====================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =====================================================================
+# Node / Frontend
+# =====================================================================
+node_modules/
+frontend/dist/
+.vercel/
+*.tsbuildinfo
+.npm/
+yarn-error.log
+npm-debug.log*
+
+# Compiled vite config artifacts (only vite.config.ts is the source)
+frontend/vite.config.d.ts
+frontend/vite.config.js
+
+# =====================================================================
+# Database (local SQLite)
+# =====================================================================
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# =====================================================================
+# Logs
+# =====================================================================
+*.log
+logs/
+
+# =====================================================================
+# OS / Editor cruft
+# =====================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =====================================================================
+# Project-specific debug screenshots (kept locally, not part of the repo)
+# =====================================================================
+audio_tab.png
+bolna_ui.png
+
+# =====================================================================
+# Coverage / test artifacts
+# =====================================================================
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover

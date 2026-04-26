@@ -1,0 +1,38 @@
+# fly.toml — Fly.io deployment config for prescreen-ai backend
+# Edit `app` to your unique app name before first deploy. `fly launch` will
+# generate this file too if you'd rather start from scratch.
+
+app = "prescreen-ai-backend"
+primary_region = "bom"   # Mumbai — lowest latency from India
+
+[build]
+
+[env]
+  HOST = "0.0.0.0"
+  PORT = "8000"
+  DATABASE_URL = "sqlite:////data/prescreen.db"
+
+[mounts]
+  source = "prescreen_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  # Keep one machine warm so Bolna webhooks don't hit cold-start delays.
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]
+
+[[http_service.checks]]
+  interval = "30s"
+  timeout = "5s"
+  grace_period = "15s"
+  method = "GET"
+  path = "/api/health"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
