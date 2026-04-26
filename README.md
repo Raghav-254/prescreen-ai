@@ -2,7 +2,6 @@
 
 AI recruiter-screen for SWE hiring. A voice agent runs structured 5–7 minute pre-screens, returns scored, structured candidate JSON, and only the candidates who clear the basics surface to the recruiter.
 
-> **Built for the Bolna Full-Stack Engineer take-home assignment.**
 > Full design rationale — problem statement, NFRs, architecture decisions, data model, agent prompts, evaluation, open risks — lives in [`design_doc.md`](./design_doc.md).
 
 ---
